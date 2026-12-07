@@ -30,7 +30,7 @@ public class BuggyProgram {
         return sum;
     }
 
-    // Method 3: loop with bounds (no array)
+    // Method 3: loop with bounds (no array
     public static int sumRange(int start, int end) {
         int low = Math.min(start, end);
         int high = Math.max(start, end);
